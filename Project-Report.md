@@ -2,6 +2,8 @@
 
 # گزارش پروژه درس ریزپردازنده
 
+دانشگاه شهید بهشتی - دکتر عطارزاده
+
 محمدمعین عربی – محمدعلی آقایانی
 
 ![game](https://github.com/ILoveBacteria/flappy-bird/blob/master/images/game.png)
